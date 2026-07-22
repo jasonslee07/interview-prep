@@ -7,6 +7,7 @@ Notes:
 - I did postfix sums since it was more intuitive to me, but prefix sums would work too
 - Make sure you're not overcounting when calculating the sum of a submatrix, so subtract the bottom right corner if it exists
 - make sure you know how to initialize a matrix of size n*m with 0s in python, I always forget the syntax
+- a smart trick I can do next time is to initialize the postfix matrix with an extra row and column of 0s so I don't have to check the edge cases
 
 Time complexity: O(1) for sumRegion, O(n*m) for initialization where n is number of rows and m is number of columns
 Auxiliary space: O(n*m) for intialization where n is number of rows and m is number of columns
