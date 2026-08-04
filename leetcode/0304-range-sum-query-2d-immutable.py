@@ -13,6 +13,8 @@ Time complexity: O(1) for sumRegion, O(n*m) for initialization where n is number
 Auxiliary space: O(n*m) for intialization where n is number of rows and m is number of columns
 """
 
+from typing import List
+
 class NumMatrix:
 
 	def __init__(self, matrix: List[List[int]]):
