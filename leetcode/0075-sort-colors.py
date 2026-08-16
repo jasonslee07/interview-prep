@@ -1,13 +1,16 @@
 """
 Problem:
-given array of only 0,1,2s, sort it in place
+Given an array of 0s, 1s, and 2s, sort it
 
 Notes:
-- there's the dutch national flag algorithm which is only a 1 pass solution, but technically this
-  bucket sort solution is the same time complexity and auxiliary space
-- note that even though there's nested for loop, the content will only run n times total
+- an easy solution is the use bucket sort which is linear time and constant extra space but
+  this is a two pass solution
+- a one pass solution is the dutch national flag algorithm
+- we partition the array, swapping 0s to the beginning and 2s to the end. 1s will naturally end
+  up in the beginning
+- note that we don't increment i when swapping with R since arr[R] could be a 0
 
-Time complexity: O(n) where n is the length of nums
+Time complexity: O(n)
 Auxiliary space: O(1)
 """
 
@@ -18,15 +21,22 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        arr = [0] * 3
-
-        for num in nums:
-            arr[num] += 1
-
+        L = 0
+        R = len(nums) - 1
         i = 0
 
-        for j in range(len(arr)):
+        while i <= R:
 
-            for _ in range(arr[j]):
-                nums[i] = j
+            if nums[i] == 0:
+                temp = nums[i]
+                nums[i] = nums[L]
+                nums[L] = temp
+                L += 1
+                i += 1
+            elif nums[i] == 2:
+                temp = nums[i]
+                nums[i] = nums[R]
+                nums[R] = temp
+                R -= 1
+            else:
                 i += 1
