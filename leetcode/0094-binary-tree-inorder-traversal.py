@@ -2,6 +2,7 @@
 Problem:
 given the root of a binary tree, return the inorder traversal
 
+
 Notes:
 - Inorder traversal means we first try to go as left as possible, and then we process the current node
 and then we repeat this traversal on the right subtree
