@@ -7,8 +7,8 @@ Notes:
 - the only difference is that we're gonna add a rule
 - a newcomer is not allowed to stand behind its twin 
 
-Time complexity: O(n^2 * n!)
-Auxiliary space: O(n * n!)
+Time complexity: O(n * n!)
+Auxiliary space: O(n!)
 """
 
 class Solution:
