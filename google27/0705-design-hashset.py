@@ -1,3 +1,18 @@
+"""
+Problem:
+design a hashset
+there will be no more than 10^4 operations
+
+Notes:
+- we will initialize an array of size 10^4 since that's the # of ops performed
+- to handle collisions, we'll use chaining
+- use dummy nodes to simplify edge cases of adding/removing in the linked list
+- since linked list is an object, we have to use for _ in range to initialize the array
+
+Time complexity: O(1) amortized cost for all ops
+Auxiliary space: O(1) for all ops
+"""
+
 class ListNode:
 
     def __init__(self, val):
